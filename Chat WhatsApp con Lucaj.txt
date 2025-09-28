@@ -1,0 +1,2 @@
+05/07/23, 05:00 - I messaggi e le chiamate sono crittografati end-to-end. Nessuno al di fuori di questa chat, nemmeno WhatsApp, può leggerne o ascoltarne il contenuto. Tocca per saperne di più.
+05/07/23, 05:00 - ‎Luca ha impostato un timer predefinito per i messaggi effimeri nelle nuove chat. I nuovi messaggi in questa chat non saranno più visibili dopo ‎90 giorni dall'invio, ad eccezione di quelli conservati. Tocca per impostare una durata diversa.
